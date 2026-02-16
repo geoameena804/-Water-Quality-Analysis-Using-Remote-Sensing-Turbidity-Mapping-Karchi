@@ -8,6 +8,8 @@ The map highlights spatial variations in water turbidity and sediment load, prov
 📍 Key Observations:
 - High turbidity detected near Kori Creek and the Indus Delta
 - Lower turbidity levels observed in offshore regions
+
+- 
 /**** Start of imports. If edited, may not auto-convert in the playground. ****/
 var AOI = 
     /* color: #d63000 */
